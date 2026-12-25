@@ -1,8 +1,8 @@
 # Agent office
 
-A bird's-eye, isometric view of Dy's four AI agents: Juno (project manager) in her glass office, and Dex (developer), Vera (tester) and Paige (documentation) at the team table. Agents waiting on Dy stand at Dy's door.
+A bird's-eye, isometric view of Dy's four AI agents: Juno (project manager) in her glass office, and Dex (developer), Vera (tester) and Paige (documentation) at the team table, all in one office. Agents waiting on Dy stand at Dy's door.
 
-- Tap or hover a character to see their current work, next step and what needs Dy.
+- Hover a character to see their current work, next step and what needs Dy. Tap a character to open that agent's chat.
 - Office/List toggle shows the same status as plain cards.
 
 ## Updating the status
